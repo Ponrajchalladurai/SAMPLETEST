@@ -1,0 +1,15 @@
+name = "Ponraj"
+
+place = "Tindivanam"
+
+degree = "Bachelor of Computer Science"
+
+college = "National College of Arts and Sciences"
+
+hobbies = "gym, cricket"
+
+print(f"Hi, I am {name} from {place}.")
+
+print(f"I completed my {degree} from {college}.")
+
+print(f"My hobbies are {hobbies}.")
